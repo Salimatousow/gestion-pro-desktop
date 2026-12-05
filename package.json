@@ -1,7 +1,7 @@
 {
   "name": "gestion-pro",
-  "version": "1.2.0",
-  "description": "Gestion pro de SALIMATOU SOW",
+  "version": "1.3.0",
+  "description": "Gestion pro ERP",
   "main": "main.js",
   "author": "Salimatou SOW",
   "license": "UNLICENSED",
@@ -15,7 +15,7 @@
   },
   "build": {
     "appId": "com.salimatousow.gestionpro",
-    "productName": "Gestion pro",
+    "productName": "Gestion pro ERP",
     "files": [
       "main.js",
       "offline.html",
@@ -31,7 +31,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "Gestion pro",
+      "shortcutName": "Gestion pro ERP",
       "installerLanguages": [
         "fr_FR"
       ],
