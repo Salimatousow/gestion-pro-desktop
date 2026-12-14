@@ -4,8 +4,8 @@ const path = require('path');
 const fs = require('fs');
 const crypto = require('crypto');
 
-// Serveur en ligne (Railway)
-const REMOTE = 'https://gestion-pro-production-d124.up.railway.app';
+// Serveur en ligne (Render)
+const REMOTE = 'const REMOTE = 'https://gestion-pro-6grm.onrender.com/app';';
 const APP_URL = 'app://gestion/app';
 
 // Le logiciel utilise sa propre adresse interne (app://gestion) : ses données
