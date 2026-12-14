@@ -5,7 +5,7 @@ const fs = require('fs');
 const crypto = require('crypto');
 
 // Serveur en ligne (Render)
-const REMOTE ='https://gestion-pro-6grm.onrender.com/app';';
+const REMOTE ='https://gestion-pro-6grm.onrender.com/app';
 const APP_URL = 'app://gestion/app';
 
 // Le logiciel utilise sa propre adresse interne (app://gestion) : ses données
